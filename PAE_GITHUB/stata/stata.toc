@@ -1,3 +1,0 @@
-v 3
-d Persistence-Adaptive Ensemble
-p pae Persistence-Adaptive Ensemble forecasting
