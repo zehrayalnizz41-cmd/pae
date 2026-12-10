@@ -1,0 +1,8 @@
+v 3
+d PAE: Persistence-Adaptive Ensemble forecasting
+d Zehra Yalniz
+d Version 0.1.3; requires Stata 16 or later
+f pae.ado
+f pae_lw.ado
+f pae.sthlp
+f pae_lw.sthlp
